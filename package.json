@@ -1,6 +1,6 @@
 {
   "name": "@questmeet/questmeet-skill",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.",
   "license": "MIT",
   "repository": {
@@ -11,7 +11,11 @@
   "keywords": [
     "agent-skills",
     "ai-agent",
+    "chatgpt-plugin",
+    "chatgpt-skills",
     "claude-skills",
+    "codex-plugin",
+    "codex-skills",
     "deepseek-harness",
     "dsh",
     "dsh-pack",
@@ -21,7 +25,6 @@
     "job-search",
     "lead-generation",
     "networking",
-    "opportunity",
     "recruiting",
     "sales",
     "skills",
