@@ -8,12 +8,11 @@
 ## Install
 
 ```sh
-# Agent Skills (Codex, Claude Code, etc.)
+# Agent Skills (Codex, Claude Code, DSH, etc.)
 npx skills add QuestMeet/questmeet-skill -g -y
-
-# DeepSeek Harness
-dsh plugin add @questmeet/questmeet-skill
 ```
+
+For DSH Desktop, open **Plugins → Add plugin** and enter `@questmeet/questmeet-skill`.
 
 ## Table of Contents
 - [Why QuestMeet Skill?](#why-questmeet-skill)
